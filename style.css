@@ -1,0 +1,170 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#fff;
+}
+
+/* HERO */
+
+.hero{
+  background:url("https://cdn.discordapp.com/attachments/1191703726966886430/1403147210947233883/banner.png");
+  background-size:cover;
+  background-position:center;
+  height:500px;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  text-align:center;
+  color:white;
+
+  padding:20px;
+}
+
+.hero-content{
+  max-width:700px;
+}
+
+.hero h1{
+  font-size:60px;
+  margin-bottom:20px;
+}
+
+.hero p{
+  font-size:18px;
+  line-height:1.6;
+  margin-bottom:30px;
+}
+
+.buttons{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+button{
+  padding:15px 25px;
+  border:none;
+  border-radius:30px;
+  cursor:pointer;
+  font-size:16px;
+}
+
+.btn-white{
+  background:white;
+  color:black;
+}
+
+.btn-black{
+  background:#23272A;
+  color:white;
+}
+
+/* SECTIONS */
+
+.section{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:50px;
+
+  padding:80px 10%;
+
+  flex-wrap:wrap;
+}
+
+.gray{
+  background:#f6f6f6;
+}
+
+.reverse{
+  flex-direction:row-reverse;
+}
+
+.image img{
+  width:100%;
+  max-width:500px;
+}
+
+.text{
+  max-width:400px;
+}
+
+.text h2{
+  font-size:40px;
+  margin-bottom:20px;
+  color:#23272A;
+}
+
+.text p{
+  font-size:18px;
+  line-height:1.6;
+}
+
+/* FINAL SECTION */
+
+.section-final{
+  background:#f6f6f6;
+  text-align:center;
+
+  padding:80px 20px;
+}
+
+.section-final h2{
+  font-size:45px;
+  margin-bottom:20px;
+}
+
+.section-final p{
+  max-width:800px;
+  margin:auto;
+  font-size:18px;
+  line-height:1.6;
+}
+
+.section-final img{
+  width:100%;
+  max-width:700px;
+  margin-top:40px;
+}
+
+/* FOOTER */
+
+.footer{
+  background:#23272A;
+  color:white;
+
+  text-align:center;
+
+  padding:30px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:768px){
+
+  .hero{
+    height:auto;
+    padding:80px 20px;
+  }
+
+  .hero h1{
+    font-size:40px;
+  }
+
+  .text h2{
+    font-size:30px;
+  }
+
+  .section{
+    padding:50px 20px;
+  }
+
+}
